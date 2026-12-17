@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f8edff, #e9d5f5, #f5e4fa);
+    color: #59436c;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid white;
+    border-radius: 28px;
+    text-align: center;
+    box-shadow: 0 15px 45px rgba(120, 80, 150, 0.15);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #a18aaf;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    flex: 1;
+    padding: 13px 5px;
+    background: #f8f0fc;
+    border-radius: 16px;
+}
+
+.stat-card span {
+    display: block;
+    color: #987da9;
+    font-size: 0.75rem;
+    margin-bottom: 5px;
+}
+
+.stat-card strong {
+    font-size: 1.5rem;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+#message {
+    font-weight: 600;
+    color: #9871b0;
+    font-size: 0.9rem;
+}
+
+select {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 10px;
+    background: #f0e3f7;
+    color: #86659b;
+    outline: none;
+    cursor: pointer;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+.hole {
+    height: 105px;
+    border: none;
+    border-radius: 20px;
+    background: #e8d7ef;
+    box-shadow: inset 0 5px 10px rgba(100, 60, 120, 0.12);
+    cursor: pointer;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 8px;
+}
+
+.hole span {
+    font-size: 3.5rem;
+    transform: translateY(100%);
+    transition: transform 0.15s ease;
+    user-select: none;
+}
+
+.hole.active span {
+    transform: translateY(0);
+}
+
+.hole.active {
+    background: #f2e5f8;
+}
+
+.hole:active {
+    transform: scale(0.96);
+}
+
+.hole:disabled {
+    cursor: default;
+}
+
+.start-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 14px;
+    background: #b78bd0;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.start-btn:hover {
+    background: #9e70bb;
+    transform: translateY(-2px);
+}
+
+.start-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.instructions {
+    margin-top: 18px;
+    color: #a18aaf;
+    font-size: 0.85rem;
+}
+
+footer {
+    margin-top: 22px;
+    color: #b19cbd;
+    font-size: 0.8rem;
+}
+
+@media (max-width: 400px) {
+    .game-container {
+        padding: 20px 15px;
+    }
+
+    .hole {
+        height: 85px;
+    }
+
+    .hole span {
+        font-size: 2.8rem;
+    }
+}

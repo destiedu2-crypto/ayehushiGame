@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ayehushi💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header>
+            <h1>🐹Ayehushi!</h1>
+            <p class="subtitle">Catch those little troublemakers!</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>TIME</span>
+                <strong id="time">30</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>BEST</span>
+                <strong id="best">0</strong>
+            </div>
+        </section>
+
+        <div class="game-info">
+            <p id="message">Ready to play? ✨</p>
+
+            <select id="difficulty">
+                <option value="900">Easy</option>
+                <option value="650" selected>Medium</option>
+                <option value="400">Hard</option>
+            </select>
+        </div>
+
+        <section class="game-board" id="gameBoard">
+            <button class="hole" data-index="0"><span></span></button>
+            <button class="hole" data-index="1"><span></span></button>
+            <button class="hole" data-index="2"><span></span></button>
+            <button class="hole" data-index="3"><span></span></button>
+            <button class="hole" data-index="4"><span></span></button>
+            <button class="hole" data-index="5"><span></span></button>
+            <button class="hole" data-index="6"><span></span></button>
+            <button class="hole" data-index="7"><span></span></button>
+            <button class="hole" data-index="8"><span></span></button>
+        </section>
+
+        <button id="startBtn" class="start-btn">Start Game ♡</button>
+
+        <p class="instructions">
+            Tap the moles before they disappear! 🐾
+        </p>
+
+        <footer>
+            Made with ♡ and lavender magic
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
